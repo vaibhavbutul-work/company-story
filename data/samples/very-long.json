@@ -1,0 +1,686 @@
+{
+ "note": "Test data. Made up.",
+ "company": "Shree Venkateshwara Balaji International Integrated Packaging, Printing, Corrugated Containers and Allied Industrial Materials Manufacturing and Trading Company (India) Private Limited",
+ "filings": [
+  {
+   "id": "L5003",
+   "form": "Incorporation",
+   "filed": "1984-06-02",
+   "financial_year": null,
+   "directors": [
+    "Lakshminarayanan Venkatasubramanian Ramanathaswamy Iyer",
+    "Anantharamakrishnan Balasubrahmanyam Chandrasekharan",
+    "Meenakshi Sundareswaran Thiruvengadathan",
+    "Priyadarshini Mukhopadhyay Bandyopadhyay",
+    "Raghunathan Seshadri",
+    "Kamala Devi"
+   ],
+   "capital_inr": 500000
+  },
+  {
+   "id": "L5006",
+   "form": "Accounts",
+   "filed": "1985-10-20",
+   "financial_year": "1984-85",
+   "unit": "lakhs",
+   "revenue": 36.12,
+   "profit": -1.8
+  },
+  {
+   "id": "L5009",
+   "form": "Annual return",
+   "filed": "1985-11-18",
+   "financial_year": "1984-85",
+   "shareholders": 2
+  },
+  {
+   "id": "L5012",
+   "form": "Loan registered",
+   "filed": "1985-01-15",
+   "financial_year": null,
+   "lender": "Sample Bank of Industrial Development and Agricultural Cooperation",
+   "amount_inr": 5000000
+  },
+  {
+   "id": "L5015",
+   "form": "Accounts",
+   "filed": "1986-10-21",
+   "financial_year": "1985-86",
+   "unit": "lakhs",
+   "revenue": 47.32,
+   "profit": 3.3
+  },
+  {
+   "id": "L5018",
+   "form": "Share allotment",
+   "filed": "1986-02-10",
+   "financial_year": null,
+   "shares": 20000,
+   "raised_inr": 5000000
+  },
+  {
+   "id": "L5021",
+   "form": "Accounts",
+   "filed": "1987-10-22",
+   "financial_year": "1986-87",
+   "unit": "lakhs",
+   "revenue": 61.99,
+   "profit": 4.3
+  },
+  {
+   "id": "L5024",
+   "form": "Annual return",
+   "filed": "1987-11-20",
+   "financial_year": "1986-87",
+   "shareholders": 4
+  },
+  {
+   "id": "L5027",
+   "form": "Accounts",
+   "filed": "1988-10-23",
+   "financial_year": "1987-88",
+   "unit": "lakhs",
+   "revenue": 81.2,
+   "profit": 5.7
+  },
+  {
+   "id": "L5030",
+   "form": "Director left",
+   "filed": "1987-12-04",
+   "financial_year": null,
+   "name": "Priyadarshini Mukhopadhyay Bandyopadhyay"
+  },
+  {
+   "id": "L5033",
+   "form": "Director joined",
+   "filed": "1987-12-04",
+   "financial_year": null,
+   "name": "Kamala Devi"
+  },
+  {
+   "id": "L5036",
+   "form": "Accounts",
+   "filed": "1989-10-24",
+   "financial_year": "1988-89",
+   "unit": "lakhs",
+   "revenue": 106.37,
+   "profit": 7.4
+  },
+  {
+   "id": "L5039",
+   "form": "Annual return",
+   "filed": "1989-11-22",
+   "financial_year": "1988-89",
+   "shareholders": 6
+  },
+  {
+   "id": "L5042",
+   "form": "Accounts",
+   "filed": "1990-10-25",
+   "financial_year": "1989-90",
+   "unit": "lakhs",
+   "revenue": 139.35,
+   "profit": 9.8
+  },
+  {
+   "id": "L5045",
+   "form": "Loan registered",
+   "filed": "1990-01-15",
+   "financial_year": null,
+   "lender": "Sample Bank of Industrial Development and Agricultural Cooperation",
+   "amount_inr": 30000000
+  },
+  {
+   "id": "L5048",
+   "form": "Accounts",
+   "filed": "1991-10-26",
+   "financial_year": "1990-91",
+   "unit": "crores",
+   "revenue": 1.83,
+   "profit": 0.13
+  },
+  {
+   "id": "L5051",
+   "form": "Annual return",
+   "filed": "1991-11-24",
+   "financial_year": "1990-91",
+   "shareholders": 8
+  },
+  {
+   "id": "L5054",
+   "form": "Accounts",
+   "filed": "1994-10-29",
+   "financial_year": "1993-94",
+   "unit": "crores",
+   "revenue": 2.39,
+   "profit": -0.12
+  },
+  {
+   "id": "L5057",
+   "form": "Accounts",
+   "filed": "1995-10-20",
+   "financial_year": "1994-95",
+   "unit": "lakhs",
+   "revenue": 313.27,
+   "profit": 21.9
+  },
+  {
+   "id": "L5060",
+   "form": "Annual return",
+   "filed": "1995-11-18",
+   "financial_year": "1994-95",
+   "shareholders": 12
+  },
+  {
+   "id": "L5063",
+   "form": "Loan registered",
+   "filed": "1995-01-15",
+   "financial_year": null,
+   "lender": "Sample Bank of Industrial Development and Agricultural Cooperation",
+   "amount_inr": 55000000
+  },
+  {
+   "id": "L5066",
+   "form": "Accounts",
+   "filed": "1996-10-21",
+   "financial_year": "1995-96",
+   "unit": "lakhs",
+   "revenue": 410.38,
+   "profit": 28.7
+  },
+  {
+   "id": "L5069",
+   "form": "Director left",
+   "filed": "1995-12-04",
+   "financial_year": null,
+   "name": "Kamala Devi"
+  },
+  {
+   "id": "L5072",
+   "form": "Director joined",
+   "filed": "1995-12-04",
+   "financial_year": null,
+   "name": "Anantharamakrishnan Balasubrahmanyam Chandrasekharan"
+  },
+  {
+   "id": "L5075",
+   "form": "Accounts",
+   "filed": "1997-10-22",
+   "financial_year": "1996-97",
+   "unit": "crores",
+   "revenue": 5.38,
+   "profit": 0.38
+  },
+  {
+   "id": "L5078",
+   "form": "Annual return",
+   "filed": "1997-11-20",
+   "financial_year": "1996-97",
+   "shareholders": 14
+  },
+  {
+   "id": "L5081",
+   "form": "Accounts",
+   "filed": "1998-10-23",
+   "financial_year": "1997-98",
+   "unit": "lakhs",
+   "revenue": 704.26,
+   "profit": 49.3
+  },
+  {
+   "id": "L5084",
+   "form": "Share allotment",
+   "filed": "1998-02-10",
+   "financial_year": null,
+   "shares": 140000,
+   "raised_inr": 35000000
+  },
+  {
+   "id": "L5087",
+   "form": "Accounts",
+   "filed": "1999-10-24",
+   "financial_year": "1998-99",
+   "unit": "lakhs",
+   "revenue": 605.66,
+   "profit": 42.4
+  },
+  {
+   "id": "L5090",
+   "form": "Annual return",
+   "filed": "1999-11-22",
+   "financial_year": "1998-99",
+   "shareholders": 16
+  },
+  {
+   "id": "L5093",
+   "form": "Accounts",
+   "filed": "2000-10-25",
+   "financial_year": "1999-00",
+   "unit": "crores",
+   "revenue": 7.93,
+   "profit": 0.56
+  },
+  {
+   "id": "L5096",
+   "form": "Loan registered",
+   "filed": "2000-01-15",
+   "financial_year": null,
+   "lender": "Sample Bank of Industrial Development and Agricultural Cooperation",
+   "amount_inr": 80000000
+  },
+  {
+   "id": "L5099",
+   "form": "Accounts",
+   "filed": "2001-10-26",
+   "financial_year": "2000-01",
+   "unit": "lakhs",
+   "revenue": 1039.38,
+   "profit": 72.8
+  },
+  {
+   "id": "L5102",
+   "form": "Annual return",
+   "filed": "2001-11-24",
+   "financial_year": "2000-01",
+   "shareholders": 18
+  },
+  {
+   "id": "L5105",
+   "form": "Accounts",
+   "filed": "2002-10-27",
+   "financial_year": "2001-02",
+   "unit": "lakhs",
+   "revenue": 1361.58,
+   "profit": 95.3
+  },
+  {
+   "id": "L5108",
+   "form": "Accounts",
+   "filed": "2003-10-28",
+   "financial_year": "2002-03",
+   "unit": "crores",
+   "revenue": 17.84,
+   "profit": -0.89
+  },
+  {
+   "id": "L5111",
+   "form": "Annual return",
+   "filed": "2003-11-26",
+   "financial_year": "2002-03",
+   "shareholders": 20
+  },
+  {
+   "id": "L5114",
+   "form": "Accounts",
+   "filed": "2004-10-29",
+   "financial_year": "2003-04",
+   "unit": "lakhs",
+   "revenue": 2336.61,
+   "profit": 163.6
+  },
+  {
+   "id": "L5117",
+   "form": "Share allotment",
+   "filed": "2004-02-10",
+   "financial_year": null,
+   "shares": 200000,
+   "raised_inr": 50000000
+  },
+  {
+   "id": "L5120",
+   "form": "Director left",
+   "filed": "2003-12-04",
+   "financial_year": null,
+   "name": "Anantharamakrishnan Balasubrahmanyam Chandrasekharan"
+  },
+  {
+   "id": "L5123",
+   "form": "Director joined",
+   "filed": "2003-12-04",
+   "financial_year": null,
+   "name": "Priyadarshini Mukhopadhyay Bandyopadhyay"
+  },
+  {
+   "id": "L5126",
+   "form": "Accounts",
+   "filed": "2005-10-20",
+   "financial_year": "2004-05",
+   "unit": "lakhs",
+   "revenue": 3060.96,
+   "profit": 214.3
+  },
+  {
+   "id": "L5129",
+   "form": "Annual return",
+   "filed": "2005-11-18",
+   "financial_year": "2004-05",
+   "shareholders": 22
+  },
+  {
+   "id": "L5132",
+   "form": "Loan registered",
+   "filed": "2005-01-15",
+   "financial_year": null,
+   "lender": "Sample Bank of Industrial Development and Agricultural Cooperation",
+   "amount_inr": 105000000
+  },
+  {
+   "id": "L5135",
+   "form": "Accounts",
+   "filed": "2006-10-21",
+   "financial_year": "2005-06",
+   "unit": "crores",
+   "revenue": 26.32,
+   "profit": 1.84
+  },
+  {
+   "id": "L5138",
+   "form": "Accounts",
+   "filed": "2008-10-23",
+   "financial_year": "2007-08",
+   "unit": "lakhs",
+   "revenue": 3448.48,
+   "profit": 241.4
+  },
+  {
+   "id": "L5141",
+   "form": "Accounts",
+   "filed": "2009-10-24",
+   "financial_year": "2008-09",
+   "unit": "crores",
+   "revenue": 45.18,
+   "profit": 3.16
+  },
+  {
+   "id": "L5144",
+   "form": "Annual return",
+   "filed": "2009-11-22",
+   "financial_year": "2008-09",
+   "shareholders": 26
+  },
+  {
+   "id": "L5147",
+   "form": "Accounts",
+   "filed": "2010-10-25",
+   "financial_year": "2009-10",
+   "unit": "lakhs",
+   "revenue": 5917.94,
+   "profit": 414.3
+  },
+  {
+   "id": "L5150",
+   "form": "Loan registered",
+   "filed": "2010-01-15",
+   "financial_year": null,
+   "lender": "Sample Bank of Industrial Development and Agricultural Cooperation",
+   "amount_inr": 130000000
+  },
+  {
+   "id": "L5153",
+   "form": "Share allotment",
+   "filed": "2010-02-10",
+   "financial_year": null,
+   "shares": 260000,
+   "raised_inr": 65000000
+  },
+  {
+   "id": "L5156",
+   "form": "Accounts",
+   "filed": "2011-10-26",
+   "financial_year": "2010-11",
+   "unit": "lakhs",
+   "revenue": 7752.5,
+   "profit": 542.7
+  },
+  {
+   "id": "L5159",
+   "form": "Annual return",
+   "filed": "2011-11-24",
+   "financial_year": "2010-11",
+   "shareholders": 28
+  },
+  {
+   "id": "L5162",
+   "form": "Accounts",
+   "filed": "2012-10-27",
+   "financial_year": "2011-12",
+   "unit": "crores",
+   "revenue": 101.56,
+   "profit": -5.08
+  },
+  {
+   "id": "L5165",
+   "form": "Director left",
+   "filed": "2011-12-04",
+   "financial_year": null,
+   "name": "Priyadarshini Mukhopadhyay Bandyopadhyay"
+  },
+  {
+   "id": "L5168",
+   "form": "Director joined",
+   "filed": "2011-12-04",
+   "financial_year": null,
+   "name": "Kamala Devi"
+  },
+  {
+   "id": "L5171",
+   "form": "Accounts",
+   "filed": "2013-10-28",
+   "financial_year": "2012-13",
+   "unit": "lakhs",
+   "revenue": 8733.97,
+   "profit": 611.4
+  },
+  {
+   "id": "L5174",
+   "form": "Annual return",
+   "filed": "2013-11-26",
+   "financial_year": "2012-13",
+   "shareholders": 30
+  },
+  {
+   "id": "L5177",
+   "form": "Accounts",
+   "filed": "2014-10-29",
+   "financial_year": "2013-14",
+   "unit": "lakhs",
+   "revenue": 11441.5,
+   "profit": 800.9
+  },
+  {
+   "id": "L5180",
+   "form": "Accounts",
+   "filed": "2015-10-20",
+   "financial_year": "2014-15",
+   "unit": "crores",
+   "revenue": 149.88,
+   "profit": 10.49
+  },
+  {
+   "id": "L5183",
+   "form": "Annual return",
+   "filed": "2015-11-18",
+   "financial_year": "2014-15",
+   "shareholders": 32
+  },
+  {
+   "id": "L5186",
+   "form": "Loan registered",
+   "filed": "2015-01-15",
+   "financial_year": null,
+   "lender": "Sample Bank of Industrial Development and Agricultural Cooperation",
+   "amount_inr": 155000000
+  },
+  {
+   "id": "L5189",
+   "form": "Accounts",
+   "filed": "2016-10-21",
+   "financial_year": "2015-16",
+   "unit": "lakhs",
+   "revenue": 19634.76,
+   "profit": 1374.4
+  },
+  {
+   "id": "L5192",
+   "form": "Share allotment",
+   "filed": "2016-02-10",
+   "financial_year": null,
+   "shares": 320000,
+   "raised_inr": 80000000
+  },
+  {
+   "id": "L5195",
+   "form": "Accounts",
+   "filed": "2017-10-22",
+   "financial_year": "2016-17",
+   "unit": "lakhs",
+   "revenue": 25721.53,
+   "profit": 1800.5
+  },
+  {
+   "id": "L5198",
+   "form": "Annual return",
+   "filed": "2017-11-20",
+   "financial_year": "2016-17",
+   "shareholders": 34
+  },
+  {
+   "id": "L5201",
+   "form": "Accounts",
+   "filed": "2018-10-23",
+   "financial_year": "2017-18",
+   "unit": "crores",
+   "revenue": 336.95,
+   "profit": 23.59
+  },
+  {
+   "id": "L5204",
+   "form": "Accounts",
+   "filed": "2019-10-24",
+   "financial_year": "2018-19",
+   "unit": "lakhs",
+   "revenue": 44140.72,
+   "profit": 3089.9
+  },
+  {
+   "id": "L5207",
+   "form": "Annual return",
+   "filed": "2019-11-22",
+   "financial_year": "2018-19",
+   "shareholders": 36
+  },
+  {
+   "id": "L5210",
+   "form": "Accounts",
+   "filed": "2020-10-25",
+   "financial_year": "2019-20",
+   "unit": "lakhs",
+   "revenue": 37961.02,
+   "profit": 2657.3
+  },
+  {
+   "id": "L5213",
+   "form": "Loan registered",
+   "filed": "2020-01-15",
+   "financial_year": null,
+   "lender": "Sample Bank of Industrial Development and Agricultural Cooperation",
+   "amount_inr": 180000000
+  },
+  {
+   "id": "L5216",
+   "form": "Director left",
+   "filed": "2019-12-04",
+   "financial_year": null,
+   "name": "Kamala Devi"
+  },
+  {
+   "id": "L5219",
+   "form": "Director joined",
+   "filed": "2019-12-04",
+   "financial_year": null,
+   "name": "Anantharamakrishnan Balasubrahmanyam Chandrasekharan"
+  },
+  {
+   "id": "L5222",
+   "form": "Accounts",
+   "filed": "2021-10-26",
+   "financial_year": "2020-21",
+   "unit": "crores",
+   "revenue": 497.29,
+   "profit": -24.86
+  },
+  {
+   "id": "L5225",
+   "form": "Annual return",
+   "filed": "2021-11-24",
+   "financial_year": "2020-21",
+   "shareholders": 38
+  },
+  {
+   "id": "L5228",
+   "form": "Accounts",
+   "filed": "2022-10-27",
+   "financial_year": "2021-22",
+   "unit": "lakhs",
+   "revenue": 65144.9,
+   "profit": 4560.1
+  },
+  {
+   "id": "L5231",
+   "form": "Share allotment",
+   "filed": "2022-02-10",
+   "financial_year": null,
+   "shares": 380000,
+   "raised_inr": 95000000
+  },
+  {
+   "id": "L5234",
+   "form": "Accounts",
+   "filed": "2023-10-28",
+   "financial_year": "2022-23",
+   "unit": "lakhs",
+   "revenue": 85339.82,
+   "profit": 5973.8
+  },
+  {
+   "id": "L5237",
+   "form": "Annual return",
+   "filed": "2023-11-26",
+   "financial_year": "2022-23",
+   "shareholders": 40
+  },
+  {
+   "id": "L5240",
+   "form": "Accounts",
+   "filed": "2024-10-29",
+   "financial_year": "2023-24",
+   "unit": "crores",
+   "revenue": 1117.95,
+   "profit": 78.26
+  },
+  {
+   "id": "L5243",
+   "form": "Accounts",
+   "filed": "2025-10-20",
+   "financial_year": "2024-25",
+   "unit": "lakhs",
+   "revenue": 146451.66,
+   "profit": 10251.6
+  },
+  {
+   "id": "L5246",
+   "form": "Annual return",
+   "filed": "2025-11-18",
+   "financial_year": "2024-25",
+   "shareholders": 42
+  },
+  {
+   "id": "L5249",
+   "form": "Loan registered",
+   "filed": "2025-01-15",
+   "financial_year": null,
+   "lender": "Sample Bank of Industrial Development and Agricultural Cooperation",
+   "amount_inr": 205000000
+  }
+ ]
+}

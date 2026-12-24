@@ -1,0 +1,7 @@
+# The task brief is not part of this project.
+task.md
+
+# Settings for the editor on this computer.
+.claude/
+
+node_modules/
