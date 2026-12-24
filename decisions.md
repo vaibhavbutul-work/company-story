@@ -109,13 +109,14 @@ S1001, S1015, S1042, S1043, S1077, S1102, S1205 (the return itself), S1266.
 
 - Rs 1 crore and above in crores, 2 decimals: Rs 11.25 Cr, not Rs 1,124.6 L.
 - Below Rs 1 crore in lakhs, 1 decimal: Rs 96.4 L.
+- The headline writes the words in full: Rs 96.4 lakh, Rs 11.25 crore. Everywhere else the page uses L and Cr.
 - The page uses the rupee sign. The original filings section keeps the filed number and unit.
 
 ## Page
 
 **Story line** (first line on laptop and on phone, starts with growth):
 
-> Sales grew 11.7x in seven years, from Rs 96.4 L to Rs 11.25 Cr. Two losses (2016-17 and 2019-20) and one year with no accounts (2020-21).
+> Sales grew 11.7x in seven years, from Rs 96.4 lakh to Rs 11.25 crore. Two losses (2016-17 and 2019-20) and one year with no accounts (2020-21).
 
 It compares 2017-18, the first full year, with 2024-25. Neither figure is corrected.
 The loss count covers every year on the page, also the short first year, so it matches the years below.

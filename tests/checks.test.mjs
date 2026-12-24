@@ -89,7 +89,7 @@ test('the repaid loan is in no year', () => {
 
 test('the story line starts with growth', () => {
   const line = storyLine(story);
-  assert.equal(line.lead + line.rest, 'Sales grew 11.7× in seven years, from ₹96.4 L to ₹11.25 Cr.');
+  assert.equal(line.lead + line.rest, 'Sales grew 11.7× in seven years, from ₹96.4 lakh to ₹11.25 crore.');
   assert.equal(line.note, 'Two losses (2016-17 and 2019-20) and one year with no accounts (2020-21).');
 });
 
@@ -113,6 +113,8 @@ test('money is written in crores from 1 crore up', () => {
   assert.equal(money(45), '₹45 L');
   assert.equal(money(0.5), '₹50,000');
   assert.equal(money(-22.6), '−₹22.6 L');
+  assert.equal(money(1124.6, { words: true }), '₹11.25 crore');
+  assert.equal(money(96.4, { words: true }), '₹96.4 lakh');
   assert.equal(money(null), '');
 });
 
@@ -159,7 +161,7 @@ test('S1266 at 11.246 and 1.023 lakhs: both small years get a warning', () => {
 
 test('S1266 at 11.246 and 1.023 lakhs: the top line leaves both years out', () => {
   const s = changed({ S1266: { revenue: 11.246, profit: 1.023 } });
-  assert.equal(topLine(s), 'Sales grew 6.6× in five years, from ₹96.4 L to ₹6.38 Cr.');
+  assert.equal(topLine(s), 'Sales grew 6.6× in five years, from ₹96.4 lakh to ₹6.38 crore.');
   assert.match(storyLine(s).note, /^2023-24 and 2024-25 are left out here, because the sales figures look doubtful\./);
 });
 
@@ -190,7 +192,7 @@ test('every jump we do not correct has a warning, whatever units are wrong', () 
     if (trusted.length > 1) {
       const full = trusted.filter((y) => !y.part);
       const start = (full.length > 1 ? full : trusted)[0];
-      assert.ok(topLine(s).endsWith(`from ${money(start.revenue)} to ${money(trusted.at(-1).revenue)}.`), what);
+      assert.ok(topLine(s).endsWith(`from ${money(start.revenue, { words: true })} to ${money(trusted.at(-1).revenue, { words: true })}.`), what);
     }
   };
   for (const a of ids) {

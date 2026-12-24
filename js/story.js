@@ -29,10 +29,10 @@ export function storyLine(story) {
   const full = known.filter((y) => !y.part);
   const start = full.length > 1 ? full[0] : known[0];
   const end = known.at(-1);
-  if (start === end) return { lead: `Sales were ${money(end.revenue)}`, rest: ` in ${end.name}, the only year ${doubtful.length ? 'with a figure we trust' : 'with accounts'}.`, note: join(leftOut, alongTheWay(story)) };
+  if (start === end) return { lead: `Sales were ${money(end.revenue, { words: true })}`, rest: ` in ${end.name}, the only year ${doubtful.length ? 'with a figure we trust' : 'with accounts'}.`, note: join(leftOut, alongTheWay(story)) };
 
   const span = end.year - start.year;
-  const inYears = `in ${word(span)} ${plural(span, 'year')}, from ${money(start.revenue)} to ${money(end.revenue)}.`;
+  const inYears = `in ${word(span)} ${plural(span, 'year')}, from ${money(start.revenue, { words: true })} to ${money(end.revenue, { words: true })}.`;
   const change = start.revenue > 0 ? end.revenue / start.revenue : null;
   let lead;
   if (change === null) lead = 'Sales changed';

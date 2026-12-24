@@ -6,7 +6,7 @@ The company and every figure are made up. Data decisions are in `decisions.md`.
 ## Sections, in this order
 
 1. **Story line and key facts**
-   - First line starts with growth: "Sales grew 11.7x in seven years, from Rs 96.4 L to Rs 11.25 Cr."
+   - First line starts with growth: "Sales grew 11.7x in seven years, from Rs 96.4 lakh to Rs 11.25 crore."
    - Four facts: revenue, profit, start date, data problems found.
 2. **Year by year**
    - One short entry per year with its filing IDs. 2020-21 stays, marked "No accounts in the file".

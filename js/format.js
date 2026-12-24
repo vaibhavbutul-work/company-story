@@ -20,13 +20,14 @@ function group(n, min, max) {
 
 // ₹1 crore and above in crores, below that in lakhs, below ₹1 lakh in rupees.
 // `exact` keeps ".0" so columns of numbers line up.
-export function money(lakhs, { exact = false } = {}) {
+// `words` writes "lakh" and "crore" in full, for the headline.
+export function money(lakhs, { exact = false, words = false } = {}) {
   if (lakhs === null || lakhs === undefined) return '';
   const size = Math.abs(lakhs);
   const sign = lakhs < 0 ? '−' : '';
   if (size === 0) return '₹0';
-  if (Math.round(size * 10) / 10 >= 100) return `${sign}₹${group(size / 100, 2, 2)} Cr`;
-  if (size >= 1) return `${sign}₹${group(size, exact ? 1 : 0, 1)} L`;
+  if (Math.round(size * 10) / 10 >= 100) return `${sign}₹${group(size / 100, 2, 2)} ${words ? 'crore' : 'Cr'}`;
+  if (size >= 1) return `${sign}₹${group(size, exact ? 1 : 0, 1)} ${words ? 'lakh' : 'L'}`;
   return `${sign}₹${group(Math.round(size * 100000), 0, 0)}`;
 }
 

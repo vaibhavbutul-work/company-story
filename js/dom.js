@@ -1,9 +1,9 @@
 // Small helpers to build the page. Text from the file is always added as text,
 // never as HTML, so nothing inside the data can run on the page.
 
-// "2023-24", "2020-01-20" and "₹47.3 L" must not break over two lines.
+// "2023-24", "2020-01-20", "₹47.3 L" and "₹47.3 lakh" must not break over two lines.
 // The result is always one element, so it stays one item inside a flex row.
-const WHOLE = /(\d{4}-\d\d(?:-\d\d)?(?!\d)|[−-]?₹[\d,.]*\d(?: (?:Cr|L)(?![a-z]))?)/;
+const WHOLE = /(\d{4}-\d\d(?:-\d\d)?(?!\d)|[−-]?₹[\d,.]*\d(?: (?:crore|lakh|Cr|L)(?![a-z]))?)/;
 function tidy(child) {
   if (typeof child !== 'string' || !WHOLE.test(child)) return child;
   const span = document.createElement('span');
