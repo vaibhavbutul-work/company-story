@@ -5,3 +5,6 @@ task.md
 .claude/
 
 node_modules/
+
+# The original chat files hold private details. Only the .md copies are public.
+ai-chats/*.jsonl

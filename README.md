@@ -4,6 +4,10 @@ One page that turns a company's filings into a story a business owner can read i
 
 **Live page: https://vaibhavbutul-work.github.io/company-story/**
 
+Video: https://youtu.be/ma8JbDVi8_8
+
+AI chats: see the ai-chats folder
+
 The company, Tarangini Packaging Private Limited, and every figure are made up. This is a take-home task for FileSure, not an official FileSure page.
 
 <p>
@@ -91,6 +95,6 @@ To use another company's filings, replace `data/filings.json` with a file in the
 
 ## Known limits
 
-- Checked in Microsoft Edge at widths from 320 to 1920 px. Not yet checked on a real phone, or in Safari or Firefox.
+- Checked in Microsoft Edge at widths from 320 to 1920 px, and on a real Android phone. Safari and Firefox are still not checked.
 - The S1239 correction is our reading, based on the years around it. The file itself does not confirm it.
 - The font, Geist, loads from Google Fonts. Without it, the page uses the device's own font.
